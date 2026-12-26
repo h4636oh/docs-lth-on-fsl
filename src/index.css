@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 20% 14%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 14%;
+
+    --primary: 220 72% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 20% 96%;
+    --secondary-foreground: 220 20% 14%;
+
+    --muted: 220 20% 96%;
+    --muted-foreground: 220 10% 46%;
+
+    --accent: 220 72% 96%;
+    --accent-foreground: 220 72% 40%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 91%;
+    --input: 220 15% 91%;
+    --ring: 220 72% 50%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 220 20% 98%;
+    --sidebar-foreground: 220 10% 36%;
+    --sidebar-primary: 220 72% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 72% 96%;
+    --sidebar-accent-foreground: 220 72% 40%;
+    --sidebar-border: 220 15% 91%;
+    --sidebar-ring: 220 72% 50%;
+
+    --doc-blue: 220 72% 50%;
+    --doc-blue-light: 220 72% 96%;
+    --doc-green: 152 60% 42%;
+    --doc-green-light: 152 60% 94%;
+    --doc-orange: 28 80% 52%;
+    --doc-orange-light: 28 80% 94%;
+    --doc-purple: 262 60% 55%;
+    --doc-purple-light: 262 60% 95%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  code, pre {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer utilities {
+  .doc-gradient {
+    background: linear-gradient(135deg, hsl(220 72% 50%) 0%, hsl(262 60% 55%) 100%);
+  }
+}
